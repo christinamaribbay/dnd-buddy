@@ -1,0 +1,20 @@
+{
+  "characterName": null,
+  "race": null,
+  "class": null,
+  "level": null,
+  "stats": {
+    "str": null,
+    "dex": null,
+    "con": null,
+    "int": null,
+    "cha": null,
+    "wis": null
+  },
+  "spells":[
+    null
+  ],
+  "inventory": [
+    null
+  ]
+}
